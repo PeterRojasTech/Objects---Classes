@@ -103,7 +103,6 @@ while playing == True:
                 selected.change_role(new_role)
             elif edit_option == "3":
                 power_input = input("Enter a new attack power (1-50): ")
-                # Check the input is a whole number from 1 to 50 before using int()
                 is_whole_number = False
                 for i in range(1, 51):
                     if power_input == str(i):
